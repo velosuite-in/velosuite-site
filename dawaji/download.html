@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Download Dawaji for Windows (64-bit, 32-bit, ARM)</title>
+<title>Download Dawaji for Windows (64-bit and ARM)</title>
 <meta name="description" content="Download Dawaji billing and stock software for Windows 10 and 11. Step-by-step install guide, the Windows protected your PC warning explained, and SHA-256 checks.">
 <link rel="canonical" href="https://velosuite.in/dawaji/download">
 <link rel="icon" href="/favicon.ico" sizes="any">
@@ -45,7 +45,7 @@
     <ul class="plain">
       <li>Your computer must have <b>Windows 10 or Windows 11</b>. Windows 7 and 8 do not work.</li>
       <li>You need about <b>500 MB</b> free space and the file is about 140 MB.</li>
-      <li>Not sure if your computer is 64-bit, 32-bit or ARM? Press the Windows key, type <b>About your PC</b>, open it and read <b>System type</b>. Most computers are 64-bit.</li>
+      <li>Not sure if your computer is 64-bit or ARM? Press the Windows key, type <b>About your PC</b>, open it and read <b>System type</b>. Most computers are 64-bit.</li>
     </ul>
 
     <p class="mt"><b>How to install</b></p>
@@ -73,7 +73,7 @@
     <p class="mt"><b>If something goes wrong</b></p>
     <ul class="plain">
       <li><b>No "Run anyway" button?</b> Close the screen. Right-click the downloaded file, choose <b>Properties</b>, tick <b>Unblock</b> at the bottom, click <b>OK</b>, then open the file again.</li>
-      <li><b>"This app can't run on your PC"?</b> You downloaded the wrong kind. Use the other button (64-bit, 32-bit or ARM) in Step 2.</li>
+      <li><b>"This app can't run on your PC"?</b> You downloaded the wrong kind. Use the other button (64-bit or ARM) in Step 2.</li>
       <li><b>The file disappeared after download?</b> Your antivirus may have moved it. Open the antivirus, restore the file, and try again.</li>
       <li><b>Still stuck?</b> Send us the message you see on the screen (a photo from your phone is fine) on <a data-wa href="#">WhatsApp</a> or at <a data-email href="#"></a>.</li>
     </ul>
@@ -90,7 +90,6 @@
     <p class="mt"><b>Other kinds of computer</b></p>
     <div class="row">
       <a id="l-x64" class="btn alt locked" href="#" download>64-bit (most computers)</a>
-      <a id="l-ia32" class="btn alt locked" href="#" download>32-bit (older computers)</a>
       <a id="l-arm64" class="btn alt locked" href="#" download>ARM (Snapdragon / Surface Pro X)</a>
     </div>
   </div>
@@ -101,7 +100,6 @@
     <p><code>Get-FileHash .\Dawaji-Setup-<span data-ver></span>-x64.exe</code></p>
     <p>The long text it shows (the Hash) must match the line below for your kind of computer.</p>
     <div class="hash"><b>64-bit</b><code data-hash="x64"></code></div>
-    <div class="hash"><b>32-bit</b><code data-hash="ia32"></code></div>
     <div class="hash"><b>ARM</b><code data-hash="arm64"></code></div>
   </div>
 
@@ -118,10 +116,10 @@
 <script>
 document.addEventListener('DOMContentLoaded', function () {
   var D = window.DAWAJI;
-  var ids = { x64: 'l-x64', ia32: 'l-ia32', arm64: 'l-arm64' };
+  var ids = { x64: 'l-x64', arm64: 'l-arm64' };
   Object.keys(ids).forEach(function (a) { document.getElementById(ids[a]).href = D.file(a); });
 
-  var label = { x64: '64-bit', ia32: '32-bit', arm64: 'ARM' };
+  var label = { x64: '64-bit', arm64: 'ARM' };
   function show(arch, sure) {
     var m = document.getElementById('main');
     m.href = D.file(arch);
@@ -153,7 +151,7 @@ document.addEventListener('DOMContentLoaded', function () {
   if (navigator.userAgentData && navigator.userAgentData.getHighEntropyValues) {
     navigator.userAgentData.getHighEntropyValues(['architecture', 'bitness']).then(function (v) {
       if (v.architecture === 'arm') show('arm64', true);
-      else if (v.architecture === 'x86' && v.bitness === '32') show('ia32', true);
+      else if (v.architecture === 'x86' && v.bitness === '32') document.getElementById('which').textContent = 'Your Windows looks like 32-bit. Dawaji needs 64-bit Windows 10 or 11.';
       else if (v.architecture === 'x86') show('x64', true);
     }).catch(function () {});
   }
