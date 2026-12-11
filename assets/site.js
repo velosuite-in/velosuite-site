@@ -6,7 +6,7 @@
 window.DAWAJI = {
   DOMAIN:        'velosuite.in',
   PATH:          '/dawaji',                 // this product's folder on the site
-  VERSION:       '1.0.0',
+  VERSION:       '1.0.1',
   EMAIL:         'dawaji@velosuite.in',     // Dawaji help (Dawaji pages)
   EMAIL_HELLO:   'hello@velosuite.in',      // everything else (VeloSuite home page)
   WHATSAPP:      '917992340712',            // digits only, with country code
@@ -18,8 +18,8 @@ window.DAWAJI = {
   PRICE_MONTH:   '599',                     // monthly
   // SHA-256 of each installer (from dist/SHA256SUMS.txt). In PowerShell: Get-FileHash .\Dawaji-Setup-1.0.0-x64.exe
   HASHES: {
-    x64:   '816bb72f46d00056c2b6bfd04d4502254458a11303d397aa82a7c558bfe813c7',
-    arm64: '87ee3207c93bdd79ae88a7f5409f33f44c4085a91558b1695172ea18c92cc402'
+    x64:   'beafe30ea19b669cbe1642ab903c95e13ebefc38652b6122a52991b635776a82',
+    arm64: '40184a35f86a06e544aa3a30885d433ce4d0a7cff9c783d862908c05fb59931b'
   }
 };
 
