@@ -1,6 +1,6 @@
 /* ============================================================
    Dawaji website settings. Change things HERE, in one place.
-   New release: change VERSION and the three HASHES below,
+   New release: change VERSION and the two HASHES below,
    then change version.json (in the dawaji folder) to the same VERSION.
    ============================================================ */
 window.DAWAJI = {
@@ -16,10 +16,9 @@ window.DAWAJI = {
   PRICE:         '4,999',                   // first year, launch price
   PRICE_REGULAR: '5,999',                   // each year after that
   PRICE_MONTH:   '599',                     // monthly
-  // SHA-256 of each installer. In PowerShell: Get-FileHash .\Dawaji-Setup-1.0.0-x64.exe
+  // SHA-256 of each installer (from dist/SHA256SUMS.txt). In PowerShell: Get-FileHash .\Dawaji-Setup-1.0.0-x64.exe
   HASHES: {
     x64:   'PASTE-X64-HASH-HERE',
-    ia32:  'PASTE-IA32-HASH-HERE',
     arm64: 'PASTE-ARM64-HASH-HERE'
   }
 };
