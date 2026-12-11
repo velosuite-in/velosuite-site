@@ -1,0 +1,4 @@
+# Installers are too big for Cloudflare Pages (25 MiB per file), so /dawaji/downloads/... forwards to the GitHub release.
+# The link people see stays on velosuite.in.
+# GitHub username and repo name below must match your public releases repo exactly: https://github.com/velosuite-in/dawaji-releases
+/dawaji/downloads/*  https://github.com/velosuite-in/dawaji-releases/releases/latest/download/:splat  302

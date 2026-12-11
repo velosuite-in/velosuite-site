@@ -1,0 +1,10 @@
+{
+  "version": "1.0.0",
+  "notes": "First public release of Dawaji.",
+  "url": "https://velosuite.in/dawaji/downloads/Dawaji-Setup-1.0.0-x64.exe",
+  "urls": {
+    "x64": "https://velosuite.in/dawaji/downloads/Dawaji-Setup-1.0.0-x64.exe",
+    "ia32": "https://velosuite.in/dawaji/downloads/Dawaji-Setup-1.0.0-ia32.exe",
+    "arm64": "https://velosuite.in/dawaji/downloads/Dawaji-Setup-1.0.0-arm64.exe"
+  }
+}

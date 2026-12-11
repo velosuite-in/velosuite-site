@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /dawaji/downloads/
+
+Sitemap: https://velosuite.in/sitemap.xml
