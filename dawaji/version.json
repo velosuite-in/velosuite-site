@@ -1,9 +1,9 @@
 {
   "version": "1.0.1",
-  "notes": "First public release of Dawaji.",
-  "url": "https://velosuite.in/dawaji/downloads/Dawaji-Setup-1.0.0-x64.exe",
+  "notes": "Arrow keys now work in stock suggestions",
+  "url": "https://velosuite.in/dawaji/downloads/Dawaji-Setup-1.0.1-x64.exe",
   "urls": {
-    "x64": "https://velosuite.in/dawaji/downloads/Dawaji-Setup-1.0.0-x64.exe",
-    "arm64": "https://velosuite.in/dawaji/downloads/Dawaji-Setup-1.0.0-arm64.exe"
+    "x64": "https://velosuite.in/dawaji/downloads/Dawaji-Setup-1.0.1-x64.exe",
+    "arm64": "https://velosuite.in/dawaji/downloads/Dawaji-Setup-1.0.1-arm64.exe"
   }
 }
