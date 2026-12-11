@@ -18,8 +18,8 @@ window.DAWAJI = {
   PRICE_MONTH:   '599',                     // monthly
   // SHA-256 of each installer (from dist/SHA256SUMS.txt). In PowerShell: Get-FileHash .\Dawaji-Setup-1.0.0-x64.exe
   HASHES: {
-    x64:   'PASTE-X64-HASH-HERE',
-    arm64: 'PASTE-ARM64-HASH-HERE'
+    x64:   'a54a96996a4c0568769cc3ed22e0c8fa5a704f659ea799018a29bdcc15442884',
+    arm64: 'd850b66a6fcba1e6edd4b151d95230a6e87db3ad9b4760bc1ff489271164a229'
   }
 };
 
