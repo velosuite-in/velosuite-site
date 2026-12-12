@@ -1,15 +1,18 @@
 /*
   X-Content-Type-Options: nosniff
   Referrer-Policy: strict-origin-when-cross-origin
+  X-Frame-Options: SAMEORIGIN
 
+# The Dawaji desktop app checks this file for updates. Never cache it.
 /dawaji/version.json
   Cache-Control: no-cache, must-revalidate
   Access-Control-Allow-Origin: *
 
-/assets/shots/*
-  Cache-Control: public, max-age=2592000
+# Hashed build files never change
+/app/*
+  Cache-Control: public, max-age=31536000, immutable
 
-/assets/*.png
+/assets/*
   Cache-Control: public, max-age=2592000
 
 /favicon.ico
