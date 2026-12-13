@@ -3,6 +3,7 @@ import { SITE } from '../config.js'
 
 // Per-page <title>, description, canonical URL and social preview tags.
 export default function Seo({ title, description, path = '/', siteName = 'VeloSuite', ogTitle, ogDescription, noindex, jsonLd }) {
+  const image = path.startsWith('/dawaji') ? 'og-dawaji.png' : 'og.png' // Dawaji pages share the Dawaji card
   const url = SITE.URL + (path.endsWith('/') ? path : path + '/') // matches how Cloudflare serves folders
   return (
     <Head>
@@ -14,7 +15,7 @@ export default function Seo({ title, description, path = '/', siteName = 'VeloSu
       <meta property="og:title" content={ogTitle || title} />
       <meta property="og:description" content={ogDescription || description} />
       <meta property="og:url" content={url} />
-      <meta property="og:image" content={`${SITE.URL}/assets/og.png`} />
+      <meta property="og:image" content={`${SITE.URL}/assets/${image}`} />
       <meta name="twitter:card" content="summary_large_image" />
       {jsonLd ? <script type="application/ld+json">{JSON.stringify(jsonLd)}</script> : null}
     </Head>

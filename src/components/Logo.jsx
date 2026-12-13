@@ -1,12 +1,6 @@
-// VeloSuite mark: a brass "V" cut into a bottle-green tile.
+// VeloSuite mark: the crystal "V" logo (public/assets/velosuite-mark.png, 192px for sharp 2x/3x screens).
 export function VeloMark({ size = 30 }) {
-  return (
-    <svg width={size} height={size} viewBox="0 0 32 32" aria-hidden="true">
-      <rect width="32" height="32" rx="8" fill="#0c3a2c" />
-      <path d="M8 9.5 16 23.5 24 9.5" fill="none" stroke="#e4d0a0" strokeWidth="3" strokeLinecap="round" strokeLinejoin="round" />
-      <path d="M12.5 9.5h7" stroke="#e4d0a0" strokeOpacity="0.5" strokeWidth="1.6" strokeLinecap="round" />
-    </svg>
-  )
+  return <img src="/assets/velosuite-mark.png" width={size} height={size} alt="" className="shrink-0" style={{ width: size, height: size }} />
 }
 
 export function Wordmark({ className = '' }) {
