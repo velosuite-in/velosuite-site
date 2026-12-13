@@ -55,4 +55,4 @@ Cloudflare Pages serves static files, so Express and MongoDB cannot run here. Wh
 
 ## Screenshots
 
-The screenshots in `public/assets/shots/` are 1200 px wide, so the site shows them at about 600 px to keep them sharp. For crisper pictures, replace them with 2400 px wide images (same file names and same aspect ratio) and the site will use them without code changes.
+The screenshots in `public/assets/shots/` are 2400 px wide (taken from the real app at 2x). When you replace one, give it a new name (for example `billing-v3.webp`) and update the name in `FeatureRows.jsx`, `Home.jsx` and `DawajiHome.jsx`. A new name makes sure browsers and WhatsApp previews do not keep showing the old picture. The same goes for the share images `og-velosuite.png` and `og-dawaji.png`.

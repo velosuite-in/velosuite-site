@@ -103,7 +103,7 @@ export default function DawajiHome() {
             </ul>
           </div>
           <div className="frame">
-            <img src="/assets/shots/dashboard.webp" width="2400" height="1926" alt="Dawaji dashboard showing today's sales, how customers paid and top selling items" decoding="async" fetchpriority="high" className="block w-full" />
+            <img src="/assets/shots/dashboard-v2.webp" width="2400" height="1926" alt="Dawaji dashboard showing today's sales, how customers paid and top selling items" decoding="async" fetchpriority="high" className="block w-full" />
           </div>
         </div>
       </section>

@@ -3,7 +3,7 @@ import { SITE } from '../config.js'
 
 // Per-page <title>, description, canonical URL and social preview tags.
 export default function Seo({ title, description, path = '/', siteName = 'VeloSuite', ogTitle, ogDescription, noindex, jsonLd }) {
-  const image = path.startsWith('/dawaji') ? 'og-dawaji.png' : 'og.png' // Dawaji pages share the Dawaji card
+  const image = path.startsWith('/dawaji') ? 'og-dawaji.png' : 'og-velosuite.png' // Dawaji pages share the Dawaji card
   const url = SITE.URL + (path.endsWith('/') ? path : path + '/') // matches how Cloudflare serves folders
   return (
     <Head>

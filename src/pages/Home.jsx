@@ -36,7 +36,7 @@ export default function Home() {
             <p className="mt-5 text-sm text-ink-2">Windows 10 and 11. Free Basic plan with no time limit.</p>
           </div>
           <div className="frame">
-            <img src="/assets/shots/dashboard.webp" width="2400" height="1926" alt="Dawaji dashboard showing today's sales, how customers paid and top selling items" decoding="async" fetchpriority="high" className="block w-full" />
+            <img src="/assets/shots/dashboard-v2.webp" width="2400" height="1926" alt="Dawaji dashboard showing today's sales, how customers paid and top selling items" decoding="async" fetchpriority="high" className="block w-full" />
           </div>
         </div>
       </section>
@@ -62,7 +62,7 @@ export default function Home() {
                 </div>
                 <div className="px-7 sm:px-9">
                   <div className="frame rounded-b-none">
-                    <img src="/assets/shots/billing.webp" width="2400" height="1350" alt="Dawaji billing screen with four medicines in a bill" loading="lazy" decoding="async" className="block w-full" />
+                    <img src="/assets/shots/billing-v2.webp" width="2400" height="1350" alt="Dawaji billing screen with four medicines in a bill" loading="lazy" decoding="async" className="block w-full" />
                   </div>
                 </div>
               </article>

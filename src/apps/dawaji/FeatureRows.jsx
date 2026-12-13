@@ -1,6 +1,6 @@
 // Alternating text / screenshot rows. Screenshots are shown at about half their
 // stored width so they stay sharp on phones and laptops with high-density screens.
-const shot = (name, w, h, alt) => ({ src: `/assets/shots/${name}.webp`, w, h, alt })
+const shot = (name, w, h, alt) => ({ src: `/assets/shots/${name}-v2.webp`, w, h, alt })
 
 const features = [
   {
