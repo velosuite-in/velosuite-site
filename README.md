@@ -56,3 +56,11 @@ Cloudflare Pages serves static files, so Express and MongoDB cannot run here. Wh
 ## Screenshots
 
 The screenshots in `public/assets/shots/` are 2400 px wide (taken from the real app at 2x). When you replace one, give it a new name (for example `billing-v3.webp`) and update the name in `FeatureRows.jsx`, `Home.jsx` and `DawajiHome.jsx`. A new name makes sure browsers and WhatsApp previews do not keep showing the old picture. The same goes for the share images `og-velosuite.png` and `og-dawaji.png`.
+
+## Testimonials
+
+The "What shop owners say" section on the home page stays hidden until `src/data/testimonials.js` has entries. Add only real quotes, with the shop owner's permission (name, shop, city).
+
+## Security headers
+
+`public/_headers` sends HSTS, a Content-Security-Policy, X-Frame-Options DENY, nosniff, a referrer policy and a permissions policy on every page. The site is static: no logins, forms or database. If you ever add a third-party script (analytics, chat widget, a form service), add its address to `script-src` / `connect-src` in the Content-Security-Policy line, or the browser will block it.

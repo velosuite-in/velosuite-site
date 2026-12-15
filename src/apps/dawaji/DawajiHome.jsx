@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react'
 import { Link } from 'react-router-dom'
-import { ArrowLeftRight, ShieldCheck, ShoppingCart, Check } from 'lucide-react'
+import { ArrowLeftRight, Smartphone, ShoppingCart, Check, CalendarClock, HardDriveDownload, RotateCcw } from 'lucide-react'
 import Seo from '../../components/Seo.jsx'
 import FeatureRows from './FeatureRows.jsx'
 import Pricing from './Pricing.jsx'
@@ -9,7 +9,8 @@ import { DAWAJI, SITE } from '../../config.js'
 
 const faqs = [
   { q: 'Does Dawaji need internet?', text: 'No. Billing, stock, khata and reports all work without internet. The app only checks a small file now and then to see if a new version is ready.' },
-  { q: 'Where is my shop data kept?', text: 'Only on your own computer. It is never sent to us, and we cannot see it. Please keep backups on a pen drive or another folder; the app helps you do this.' },
+  { q: 'Where is my shop data kept?', text: 'Only on your own computer. It is never sent to us, and we cannot see it. Dawaji backs it up every day, and you can add a second copy on a pen drive or a Google Drive or OneDrive folder.' },
+  { q: 'What if my computer crashes or is stolen?', text: 'Dawaji saves a backup every day and when you close it. If you also choose a pen drive or a folder that syncs to Google Drive or OneDrive, every backup is copied there too. Install Dawaji on another Windows computer, restore the latest backup file, and carry on. A Standard licence works on one computer, so message us if you need to move it. Without a second copy, backups live on the same computer, so please set one up.' },
   { q: 'Which computers does it work on?', text: 'Windows 10 and Windows 11 only, in 64-bit and ARM versions. 32-bit Windows is not supported. Windows 7 and 8 do not work. There is no Mac or phone version for now.' },
   {
     q: 'Windows says "Windows protected your PC". Is it safe?',
@@ -29,14 +30,14 @@ const faqs = [
 
 const more = [
   { icon: ShoppingCart, title: 'Purchases and returns', text: 'Enter supplier bills with batch and expiry (Standard plan). Customer returns and cancelled bills work on every plan.' },
-  { icon: ShieldCheck, title: 'Backups and phone view', text: 'Backups with a second place such as a pen drive. See your shop summary on your phone over the shop Wi-Fi (Standard plan).' },
+  { icon: Smartphone, title: 'Phone view', text: 'See today\'s sales and your shop summary on your phone over the shop Wi-Fi (Standard plan).' },
   { icon: ArrowLeftRight, title: 'Move from old software', text: 'Bring in items, customers and suppliers from an Excel or CSV file, in any column order (Standard plan).' },
 ]
 
 const why = [
   ['A free plan that stays free.', 'Basic is not a short trial. Use it as long as you like.'],
   ['Works without internet.', 'Bill even when the connection is down.'],
-  ['Your data stays with you.', 'It is stored on your computer and never sent to us.'],
+  ['Your data stays with you.', 'It is stored on your computer and never sent to us, with automatic backups every day.'],
   ['Practise first.', 'Take the tour on a copy of the app so your real data stays clean.'],
   ['One simple yearly price.', 'No hidden charges, and your data is never deleted or hidden if a plan ends.'],
   ['Made for Indian medical shops.', 'GST, expiry, khata and Schedule H1 / X registers are built in.'],
@@ -97,7 +98,7 @@ export default function DawajiHome() {
               <a href="#features" className="btn btn-line">See the screens</a>
             </div>
             <ul className="mt-7 grid gap-2 text-[0.98rem] text-ink-2 sm:grid-cols-2">
-              {['Works without internet', 'Free Basic plan forever', 'Windows 10 / 11', 'Data never leaves your PC'].map((t) => (
+              {['Works without internet', 'Free Basic plan forever', 'Windows 10 / 11', 'Automatic daily backups'].map((t) => (
                 <li key={t} className="flex items-center gap-2.5"><Check size={17} className="text-brand" />{t}</li>
               ))}
             </ul>
@@ -132,6 +133,28 @@ export default function DawajiHome() {
               </div>
             ))}
           </div>
+        </div>
+      </section>
+
+      {/* Backups */}
+      <section id="backup" className="py-16 sm:py-24">
+        <div className="wrap">
+          <h2 className="h-section max-w-3xl text-3xl sm:text-5xl">Your data lives on your computer. Dawaji keeps it safe.</h2>
+          <p className="lead mt-4 max-w-2xl">Hard disks fail and Windows goes wrong. That is why backups are part of Dawaji, in every plan including the free one.</p>
+          <div className="mt-12 grid gap-10 md:grid-cols-3">
+            {[
+              { icon: CalendarClock, title: 'Backups happen by themselves', text: 'Dawaji saves a backup every day when it opens and again when you close it. It keeps the latest 30, plus the last copy of each day for 60 days.' },
+              { icon: HardDriveDownload, title: 'A second copy somewhere else', text: 'Choose a pen drive or a folder that syncs to Google Drive or OneDrive. Every backup is copied there too, so a broken or stolen computer does not take your data with it.' },
+              { icon: RotateCcw, title: 'Restore in a few clicks', text: 'Pick a backup file and restore it. Your current data is saved first, so you can undo. If the data file is ever damaged, Dawaji brings back the newest good backup by itself.' },
+            ].map((m) => (
+              <div key={m.title}>
+                <span className="grid size-12 place-items-center rounded-full bg-tint text-brand"><m.icon size={22} strokeWidth={1.8} /></span>
+                <h3 className="mt-4 text-xl font-bold tracking-tight">{m.title}</h3>
+                <p className="mt-2 leading-relaxed text-ink-2">{m.text}</p>
+              </div>
+            ))}
+          </div>
+          <p className="mt-10 max-w-2xl text-ink-2">The owner sets up the second copy once, from the gear menu under Backup and restore. It takes about a minute.</p>
         </div>
       </section>
 
