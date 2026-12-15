@@ -17,8 +17,8 @@ export const SITE = {
 export const DAWAJI = {
   DOMAIN: SITE.DOMAIN,
   PATH: '/dawaji',
-  VERSION: '1.0.1',
-  RELEASE_NOTES: 'Arrow keys now work in stock suggestions',
+  VERSION: '1.1.0',
+  RELEASE_NOTES: 'Recent bills list and +/- quantity buttons at the billing counter. Schedule H/H1/X can now be set while adding stock or a purchase. Empty Stock and Purchases screens now guide you. Update links are now signed, plus fixes for PDF saving and the clock check',
   EMAIL: 'dawaji@velosuite.in', // Dawaji help
   // Standard plan prices in Rs. CONFIRM before publishing.
   PRICE: '4,999', // first year, launch price
@@ -27,8 +27,8 @@ export const DAWAJI = {
   // SHA-256 of each installer (from dist/SHA256SUMS.txt).
   // In PowerShell: Get-FileHash .\Dawaji-Setup-<version>-x64.exe
   HASHES: {
-    x64: 'beafe30ea19b669cbe1642ab903c95e13ebefc38652b6122a52991b635776a82',
-    arm64: '40184a35f86a06e544aa3a30885d433ce4d0a7cff9c783d862908c05fb59931b',
+    x64: '4e0506dc5cbeaf435fee3ca4de97133491b8af76caf466dae909b40e0d662a6f',
+    arm64: '42be73f37dd96ba54aef7dfbe633ea36c7711ad9a222d5d3c2be960352b2ea5d',
   },
 }
 
