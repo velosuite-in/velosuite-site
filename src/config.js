@@ -17,8 +17,8 @@ export const SITE = {
 export const DAWAJI = {
   DOMAIN: SITE.DOMAIN,
   PATH: '/dawaji',
-  VERSION: '1.1.1',
-  RELEASE_NOTES: 'Schedule G option added. Medicine names now show their type (Tab/Cap, Syrup, Inj) and suggestions can be picked with arrow keys. Add stock has more hints and 110+ new medicine suggestions.',
+  VERSION: '1.1.2',
+  RELEASE_NOTES: 'Up/Down arrows loop in all suggestion lists. Add Stock reordered (Schedule first). Composition typing fixed. Item type tags in billing search. Separate H1, X and H registers fill automatically, with Rx ticks and X receipts,supplier DL, manufacturer on bills.',
   EMAIL: 'dawaji@velosuite.in', // Dawaji help
   // Standard plan prices in Rs. CONFIRM before publishing.
   PRICE: '4,999', // first year, launch price
@@ -27,8 +27,8 @@ export const DAWAJI = {
   // SHA-256 of each installer (from dist/SHA256SUMS.txt).
   // In PowerShell: Get-FileHash .\Dawaji-Setup-<version>-x64.exe
   HASHES: {
-    x64: '1cca57a7b3ee1da57b941f85405e35a25d845231f92bcc8122bcbd014fac8a06',
-    arm64: 'cf6b55a088ee782d3447f5d400d30373a842cf2754a0657890ef97c43afb5484',
+    x64: '2bd4552778bbdc81279d0bc536d878c027917618c1ac2b6d17a20974481b4f14',
+    arm64: 'a20e98f4fa73bc3faba77d25bd883b93285d12ff3215808cd64a0c442dbc3981',
   },
 }
 
